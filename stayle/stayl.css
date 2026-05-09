@@ -1,0 +1,423 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "share";
+}
+
+.navbar{
+    display: flex;
+    padding: 0 60px;
+    width: 100%;
+    height: 75px;
+    align-items: center;
+    border: 1px solid #242424
+}
+.header .container{
+    width: 100%;
+    height: 75px;
+}
+.navbar__title{
+    font-size: 24px;
+    font-weight: 450;
+    align-items: center;
+
+}
+.nav__list{
+    display: flex;
+    list-style: none;
+   align-items: center;
+   gap: 120px;
+}
+.nav__link{
+    font-size: 24px;
+    font-weight: 400;
+    color: black;
+    text-decoration:none ;
+}
+.nav__link:hover{
+    color: gray;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+}
+.icons2{
+ display: flex;
+ position: absolute;
+ right: 108px;
+ gap: 60px;
+ cursor: pointer;
+}
+/*main start*/
+.intro{
+    position: relative;
+    height: 800px;
+}
+.intro__bg{
+    width: 100%;
+    height: 850px;
+
+}
+.intro__enter{
+    position: absolute;
+    margin-top: 300px;
+    top: 0;
+    left: 0;
+    color: #fff;
+    padding-left: 108px;
+    
+}
+.intro__title{
+    font-size: 60px;
+    font-weight: 300;
+}
+.intro__text{
+    text-align:justify;
+    width: 500px;
+    margin-top: 40px;
+}
+.intro__buton{
+    cursor: pointer;
+font-size: 24px;
+color: #fff;
+width: 170px;
+height: 70px;
+background-color: rgba(36, 36, 36, 0);
+border: 2px solid #EEEEEE;
+margin-top: 60px;
+}
+.intro__buton:hover{
+    background-color:grey;
+    height: 100px;
+    border-radius: 50px;
+    transition: 02s;
+}
+/*main 1 bolim tugadi*/
+/*main 2 bolim boshlandi*/
+.intro__no2 .container{
+    width: 100%;
+    height: 1079px;
+}
+.intro__no2{
+    margin-top: 140px;
+}
+.title__border{
+    position: relative;
+    font-size: 30px;
+}
+.border{
+    position: absolute;
+    top: 23px;
+    bottom: 23px;
+    left: 120px;
+    right: 0;
+    width: 144px;
+    height: 2px;
+    border: solid 2px #242424;
+}
+.intro3__title{
+    margin-top: 25px;
+    font-size: 24px;
+    color: #242424;
+}
+.main2{
+padding: 0 150px;
+}
+.text__intro2{
+    margin-top: 20px;
+    font-size: 17px;
+    color: #6C6C6C;
+    width: 1280px;
+}
+
+.parent{
+ display: flex;
+ margin-top: 60px;
+ gap: 20px;
+
+}
+.parent2{
+    flex-direction: column;
+    
+}
+.child{
+position: relative;
+}
+
+.child2{
+position: relative;
+  width: 730px;
+   height: 350px;
+}
+
+.chiled__text{
+margin-left: 20px;
+}
+.child1__img{
+   width: 730px;
+   height: 350px;
+   
+}
+.child2__img{
+     width:100%;
+   height: 100%;
+   margin-top: 20px;
+}
+.child3__img{
+    width: 900px;
+    width: 483px;
+}
+.chiled__text{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 24px;
+    color: #F9F8F4;
+}
+
+.number{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    
+    font-size: 24px;
+    color: #fff;
+    background: #242424;
+    width: 110px;
+    height: 55px;
+
+}
+.number2{
+       display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    
+    font-size: 24px;
+    color: #fff;
+    background: #242424;
+    width: 110px;
+    height: 55px;
+}
+.child__text1{
+ margin-top: 120px;
+}
+.child__text3{
+    margin-top: 490px;
+}
+
+.child__ft__text{
+    font-size: 16px;
+    margin-top: 20px;
+}
+.child__text{
+    font-size: 16px;
+    margin-top: 10px;
+}
+.child__ft2__text{
+    margin-top: 20px;
+}
+/*main2 end*/
+/*imgs__4 start*/
+.titles{
+ position: relative;
+ line-height: 40px;
+ padding: 0 150px;
+}
+.intro2__title2{
+ position: relative;
+    font-size: 40px;
+}
+.border2{
+    position: absolute;
+    top: 22px;
+    bottom: 23px;
+    margin-left: 260px;
+    width: 144px;
+    height: 2px;
+    border: solid 2px #242424;
+}
+.titles__text{
+    margin-top: 30px;
+font-size: 25px;
+
+}
+.text__ft{
+color: #6C6C6C;
+}
+/*img 6start*/
+.imgs6{
+    display: flex;
+    flex-wrap: wrap;
+   padding-left: 130px;
+   margin-top: 30px;
+}
+.img6{
+    position: relative;
+    gap: 20px;
+max-width: 420px;
+max-height: 700px;
+width: 100%;
+height: 100%;
+padding: 10px;
+
+}
+.imgs{
+position: relative;
+max-width: 420px;
+max-height: 700px;
+}
+.number_ic{
+    display: flex;
+    position: absolute;
+    top: 0;
+  
+     margin-top: 20px;
+    margin-left: 20px;
+   
+}
+
+.number__imgs6{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 40px;
+    color: #fff;
+    background: #242424;
+  
+}
+.imgs5__ic{
+   padding: 10px;
+    background: #fff;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;  
+}
+.imgs5__ic:hover{
+   margin-top: 5px;
+   transition: 0.1s;
+
+}
+.ic{
+    display: flex;
+    margin-left: 190px;
+    gap: 15px;
+}
+.bt__title{
+    position: absolute;
+    bottom: 24px;
+    margin-left: 24px;
+}
+.title__img6{
+font-size: 24px;
+color: #F9F8F4;
+}
+.img__text{
+font-size: 16px;
+color: rgba(249, 248, 244, 0.696);
+margin-top: 7px;
+}
+.usd{
+    font-size: 24px;
+    color: #F9F8F4;
+    margin-top: 40px;
+}
+.buy{
+    cursor: pointer;
+width: 150px;
+height: 50px;
+background: #fff;
+font-size: 24px;
+margin-top: 10px;
+border:solid 1px black;
+}
+.buy:hover{
+    border-radius: 50px;
+    transition: 0.5s;
+}
+/*ft start*/
+.titles{
+    position: relative;
+}
+.ft__title{
+    margin-top: 80px;
+font-size: 40px;
+}
+.bordr3{
+    position: absolute;
+border: solid 2px #242424;
+width: 144px;
+top: 20px;
+left: 340px;
+}
+.ft__text{
+    margin-top: 20px;
+font-size: 24px;
+}
+.ft__text2{
+    color: #6C6C6C;
+    margin-top: 10px;
+    line-height: 20px;
+}
+.ft__img{
+    object-fit: cover;
+   background-position:bottom 100%;
+    margin-top: 60px;
+    width: 1520px;
+    height: 500px;
+    padding: 0 150px;
+    
+}
+.footer .container{
+    height: 300px;
+}
+.ft__border{
+    margin-top: 100px;
+    border: solid 1px black;
+    width: 1920;
+height: 344;
+}
+.navs{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    width: 100%;
+    height: 100%;
+    gap: 560px;
+    padding: 0 150px;
+}
+.ft__list{
+    display: flex;
+    list-style: none;
+    gap: 100px;
+}
+.ft__link{
+    font-size: 24px;
+    text-decoration: none;
+    color: black;
+}
+.ft__link:hover{
+    color: #6C6C6C;
+}
+.nav__icons{
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+.brz__title{
+    font-size: 24px;
+    margin-bottom: 20px;    
+}
+
+
+
+
+
+
+
